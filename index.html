@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Фільми</title>
+
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Verdana, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+
+        header {
+            background: lightblue;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1{
+            margin: 0;
+        }
+
+
+        nav {
+            background-color: lightgreen;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            width: 150px;
+        }
+
+        nav a {
+            display: block;
+            text-align: center;
+            line-height: 50px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+
+            padding: 20px;
+        }
+
+        .block {
+            background-color: white;
+
+            flex: 1 1 300px;
+            max-width: 350px;
+
+            border: 1px solid #ccc;
+            border-radius: 12px;
+
+            padding: 20px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            text-align: center;
+        }
+
+
+        img {
+            width: 140px;
+            height: 200px;
+            object-fit: cover;
+
+            border-radius: 10px;
+        }
+
+        h3{
+            margin-top: 15px;
+        }
+
+        p{
+            color: #444;
+        }
+
+
+        footer {
+            background: lightblue;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+
+        @media (max-width: 700px){
+
+            nav ul{
+                flex-direction: column;
+            }
+
+            nav li{
+                width: 100%;
+            }
+
+            .block{
+                max-width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Цікаві фільми до перегляду</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="about.html">Про нас</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <div class="block">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHk4G4CR0G4ESaWoCWmmdJr0HBPHZ0M3XmgA&s">
+
+        <h3>Інтерстеллар</h3>
+
+        <p>
+            Захопливий фільм про космос,
+            подорожі в часі та порятунок людства.
+        </p>
+    </div>
+
+    <div class="block">
+        <img src="https://ua-images.kinorium.com/movie/300/352641.jpg?1701100032">
+
+        <h3>Темний лицар</h3>
+
+        <p>
+            Відомий фільм про Бетмена
+            та боротьбу з Джокером.
+        </p>
+    </div>
+
+    <div class="block">
+        <img src="https://ua-images.kinorium.com/movie/600/444358.jpg?1703940276">
+
+        <h3>Доктор Стрендж</h3>
+
+        <p>
+            Фантастичний фільм про магію,
+            мультивсесвіт і супергероя Marvel.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Мій сайт про фільми</p>
+</footer>
+
+</body>
+</html>

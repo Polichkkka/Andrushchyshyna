@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про нас</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            font-family: Verdana, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header{
+            background: lightblue;
+            text-align: center;
+            padding: 1px;
+        }
+
+        nav{
+            background: lightgreen;
+        }
+
+        nav ul{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+        }
+
+        nav li{
+            width: 150px;
+        }
+
+        nav a{
+            display: block;
+            text-align: center;
+            line-height: 50px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        nav a:hover{
+            background: darkgreen;
+            color: white;
+        }
+
+
+        main{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .content{
+            flex: 2;
+        }
+
+        .sidebar{
+            flex: 1;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .box{
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input, textarea{
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button{
+            padding: 10px;
+            background: lightgreen;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: darkgreen;
+            color: white;
+        }
+
+        .images{
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .images img{
+            width: 100px;
+            border-radius: 10px;
+        }
+
+        footer{
+            background: lightblue;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Про Нас</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="about.html">Про нас</a></li>
+    </ul>
+</nav>
+
+<main>
+    <div class="content">
+
+        <div class="box">
+            <h2>Чим займається проєкт?</h2>
+            <p>
+                Цей сайт створений як онлайн-кіноархів, де зібрані
+                улюблені фільми, їх описи та відгуки користувачів.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Для кого створено?</h2>
+            <p>
+                Сайт створений для всіх, хто любить кіно:
+                школярів, студентів та просто фанатів фільмів.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Чому нам можна довіряти?</h2>
+            <p>
+                Ми використовуємо перевірену інформацію,
+                реальні описи фільмів та чесні відгуки.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Команда</h2>
+            <p>
+                Автор: Андрущишина Поліна<br>
+                Розробка: навчальний проєкт<br>
+                Дизайн: власна робота
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Контакти</h2>
+            <p>Email: polina@gmail.com</p>
+            <p>Телефон: +380 00 000 0000</p>
+        </div>
+
+        <div class="box">
+            <h2>Зворотний зв’язок</h2>
+
+            <form>
+                <input type="text" placeholder="Ваше ім’я">
+                <input type="email" placeholder="Email">
+                <textarea rows="4" placeholder="Ваше повідомлення"></textarea>
+                <button type="submit">Надіслати</button>
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+</main>
+
+<footer>
+    <p>© 2026 Мій сайт про фільми</p>
+</footer>
+
+</body>
+</html>
